@@ -1,0 +1,7 @@
+﻿code_transporteur,nom_transporteur,taux_ponctualite_contractuel,retard_moyen_min
+TRP01,Trans Lagune Express,0.94,45
+TRP02,Ivoire Fret Services,0.92,50
+TRP03,Savane Logistique,0.9,60
+TRP04,Rapid Cargo CI,0.68,150
+TRP05,Comoé Transport,0.91,55
+TRP06,Golfe Routier,0.93,40

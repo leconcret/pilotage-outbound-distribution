@@ -1,0 +1,61 @@
+﻿code_produit,designation,famille,cartons_par_palette,poids_carton_kg,prix_carton_fcfa
+SKU001,Chocolat en poudre 400 g,Boissons en poudre,87,10.4,24200
+SKU002,Chocolat en poudre 1 kg,Boissons en poudre,73,7.7,19800
+SKU003,Café soluble 50 g,Boissons en poudre,87,13.1,12900
+SKU004,Café soluble 200 g,Boissons en poudre,86,10.5,17600
+SKU005,Boisson maltée 400 g,Boissons en poudre,73,13.2,30800
+SKU006,Boisson maltée 900 g,Boissons en poudre,90,11.5,26100
+SKU007,Café 3-en-1 (boîte de 20),Boissons en poudre,83,8.5,19200
+SKU008,Chocolat en poudre sachet 20 g (x50),Boissons en poudre,87,6.8,14800
+SKU009,Lait en poudre 400 g,Produits laitiers,77,8.3,31900
+SKU010,Lait en poudre 900 g,Produits laitiers,71,4.1,23500
+SKU011,"Lait en poudre 2,5 kg",Produits laitiers,80,6.0,29200
+SKU012,Lait concentré sucré 397 g,Produits laitiers,67,8.4,17700
+SKU013,Lait concentré non sucré 410 g,Produits laitiers,80,12.7,37100
+SKU014,Lait en poudre sachet 25 g (x50),Produits laitiers,64,10.1,19500
+SKU015,Lait infantile 1er âge 400 g,Produits laitiers,69,9.6,22900
+SKU016,Lait infantile 2e âge 400 g,Produits laitiers,79,13.0,18500
+SKU017,Céréales petit-déjeuner 375 g,Céréales,58,7.1,16200
+SKU018,Céréales petit-déjeuner 750 g,Céréales,64,11.0,14900
+SKU019,Céréales infantiles blé 400 g,Céréales,61,9.8,13400
+SKU020,Céréales infantiles riz 400 g,Céréales,60,11.3,27400
+SKU021,Flocons d'avoine 500 g,Céréales,59,7.7,22400
+SKU022,Barres céréales (x6),Céréales,63,8.9,24300
+SKU023,Céréales chocolatées 330 g,Céréales,50,9.8,22200
+SKU024,Muesli 500 g,Céréales,64,4.0,37000
+SKU025,Cubes bouillon poulet (x100),Culinaire,98,7.3,25500
+SKU026,Cubes bouillon boeuf (x100),Culinaire,90,4.9,41300
+SKU027,Cubes bouillon crevette (x100),Culinaire,89,4.6,20000
+SKU028,Assaisonnement en poudre 1 kg,Culinaire,100,11.3,18300
+SKU029,Sauce tomate concentrée 400 g,Culinaire,87,8.2,36200
+SKU030,Purée de tomate 70 g (x50),Culinaire,91,13.6,40600
+SKU031,Bouillon en poudre 900 g,Culinaire,100,5.6,42900
+SKU032,Cubes bouillon épicés (x100),Culinaire,93,4.2,17600
+SKU033,Mayonnaise 475 g,Culinaire,100,10.7,25000
+SKU034,Moutarde 370 g,Culinaire,85,4.9,6500
+SKU035,Vinaigre 1 L,Culinaire,97,8.9,29500
+SKU036,Huile végétale 1 L,Culinaire,92,9.6,40700
+SKU037,Bonbons menthe (x100),Confiserie,71,5.9,42700
+SKU038,Bonbons fruits (x100),Confiserie,84,11.9,30900
+SKU039,Gaufrettes chocolat (x24),Confiserie,66,9.5,41800
+SKU040,Biscuits chocolat (x24),Confiserie,78,6.3,29400
+SKU041,Biscuits lait (x24),Confiserie,80,5.3,30000
+SKU042,Tablette chocolat 100 g (x20),Confiserie,82,8.0,35900
+SKU043,Barre chocolatée (x24),Confiserie,72,10.1,39400
+SKU044,Sucettes (x50),Confiserie,66,10.3,18500
+SKU045,"Eau minérale 0,5 L (x12)",Eaux et boissons,40,7.4,32100
+SKU046,"Eau minérale 1,5 L (x6)",Eaux et boissons,53,5.3,16900
+SKU047,Eau minérale 5 L,Eaux et boissons,47,4.8,27600
+SKU048,Jus d'orange 1 L (x6),Eaux et boissons,40,6.3,26100
+SKU049,Boisson lactée 200 ml (x24),Eaux et boissons,60,12.8,19800
+SKU050,Boisson cacaotée 180 ml (x24),Eaux et boissons,53,7.2,18200
+SKU051,Jus multifruits 1 L (x6),Eaux et boissons,41,10.6,38000
+SKU052,Eau gazeuse 1 L (x6),Eaux et boissons,42,8.7,27800
+SKU053,Petits pots fruits (x12),Nutrition,58,11.0,35100
+SKU054,Petits pots légumes (x12),Nutrition,75,12.9,14400
+SKU055,Compléments nutritionnels 400 g,Nutrition,64,11.2,38800
+SKU056,Farine infantile 250 g,Nutrition,68,7.4,32900
+SKU057,Boisson protéinée 400 g,Nutrition,67,8.1,10000
+SKU058,Barres nutritionnelles (x12),Nutrition,67,7.5,43600
+SKU059,Céréales seniors 400 g,Nutrition,60,5.1,20300
+SKU060,Lait de croissance 800 g,Nutrition,59,5.0,16400

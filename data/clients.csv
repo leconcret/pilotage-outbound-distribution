@@ -1,0 +1,121 @@
+﻿code_client,nom_client,type_client,ville,region,delai_transport_jours
+CL001,Distri Touré Korhogo,Distributeur,Korhogo,Nord,2
+CL002,Ets Traoré Abidjan,Grossiste,Abidjan,Abidjan,0
+CL003,Ets Bamba San-Pédro,Grossiste,San-Pédro,Sud-Ouest,1
+CL004,Ets Diabaté Daloa,Grossiste,Daloa,Centre-Ouest,1
+CL005,Boutique N'Guessan Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL006,Magasin Kouassi Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL007,Comptoir Coulibaly Abidjan,Grossiste,Abidjan,Abidjan,0
+CL008,Grossiste Soro Abidjan,Grossiste,Abidjan,Abidjan,0
+CL009,Marché Sangaré Man,Grande distribution,Man,Ouest,2
+CL010,Alimentation Koné Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL011,Ets Sangaré Daloa,Grossiste,Daloa,Centre-Ouest,1
+CL012,Négoce Diallo Abengourou,Distributeur,Abengourou,Est,1
+CL013,Hyper Assi Daloa,Grande distribution,Daloa,Centre-Ouest,1
+CL014,Négoce Kouamé Abidjan,Distributeur,Abidjan,Abidjan,0
+CL015,Comptoir Diallo Grand-Bassam,Grossiste,Grand-Bassam,Sud,1
+CL016,Magasin Bamba Grand-Bassam,Semi-grossiste,Grand-Bassam,Sud,1
+CL017,Négoce Aka Abidjan,Distributeur,Abidjan,Abidjan,0
+CL018,Négoce Brou Bouaké,Distributeur,Bouaké,Centre,1
+CL019,Magasin Konan Daloa,Semi-grossiste,Daloa,Centre-Ouest,1
+CL020,Boutique Sangaré Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL021,Ets Koné Abidjan,Grossiste,Abidjan,Abidjan,0
+CL022,Hyper Koné Abidjan,Grande distribution,Abidjan,Abidjan,0
+CL023,Magasin Touré Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL024,Comptoir Yao Abidjan,Grossiste,Abidjan,Abidjan,0
+CL025,Grossiste Diabaté Bouaké,Grossiste,Bouaké,Centre,1
+CL026,Ets Soro Abidjan,Grossiste,Abidjan,Abidjan,0
+CL027,Magasin Kouassi Yamoussoukro,Semi-grossiste,Yamoussoukro,Centre,1
+CL028,Magasin Touré Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL029,Dépôt Koné Grand-Bassam,Distributeur,Grand-Bassam,Sud,1
+CL030,Dépôt Diabaté Bouaké,Distributeur,Bouaké,Centre,1
+CL031,Alimentation Soro Daloa,Semi-grossiste,Daloa,Centre-Ouest,1
+CL032,Super Kouassi Grand-Bassam,Grande distribution,Grand-Bassam,Sud,1
+CL033,Marché Traoré Grand-Bassam,Grande distribution,Grand-Bassam,Sud,1
+CL034,Boutique Bamba Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL035,Boutique Diallo Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL036,Distri Fofana Daloa,Distributeur,Daloa,Centre-Ouest,1
+CL037,Ets Soro Abengourou,Grossiste,Abengourou,Est,1
+CL038,Comptoir Aka Grand-Bassam,Grossiste,Grand-Bassam,Sud,1
+CL039,Négoce Kouamé Bouaké,Distributeur,Bouaké,Centre,1
+CL040,Boutique Kouamé Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL041,Magasin Soro Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL042,Comptoir Touré Daloa,Grossiste,Daloa,Centre-Ouest,1
+CL043,Marché Ouattara Abidjan,Grande distribution,Abidjan,Abidjan,0
+CL044,Alimentation Bamba Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL045,Ets Sangaré Abidjan,Grossiste,Abidjan,Abidjan,0
+CL046,Ets Soro Korhogo,Grossiste,Korhogo,Nord,2
+CL047,Boutique Diabaté Yamoussoukro,Semi-grossiste,Yamoussoukro,Centre,1
+CL048,Boutique Diabaté Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL049,Ets Traoré Daloa,Grossiste,Daloa,Centre-Ouest,1
+CL050,Comptoir Brou Abidjan,Grossiste,Abidjan,Abidjan,0
+CL051,Négoce Kouassi Daloa,Distributeur,Daloa,Centre-Ouest,1
+CL052,Distri Ouattara Yamoussoukro,Distributeur,Yamoussoukro,Centre,1
+CL053,Négoce Yao Yamoussoukro,Distributeur,Yamoussoukro,Centre,1
+CL054,Négoce Kacou Abidjan,Distributeur,Abidjan,Abidjan,0
+CL055,Magasin Sangaré Yamoussoukro,Semi-grossiste,Yamoussoukro,Centre,1
+CL056,Négoce Kouamé Abidjan,Distributeur,Abidjan,Abidjan,0
+CL057,Super Kacou Abidjan,Grande distribution,Abidjan,Abidjan,0
+CL058,Négoce Brou San-Pédro,Distributeur,San-Pédro,Sud-Ouest,1
+CL059,Comptoir Ouattara Yamoussoukro,Grossiste,Yamoussoukro,Centre,1
+CL060,Magasin Kacou Grand-Bassam,Semi-grossiste,Grand-Bassam,Sud,1
+CL061,Boutique N'Guessan Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL062,Grossiste Diabaté Bouaké,Grossiste,Bouaké,Centre,1
+CL063,Grossiste Soro San-Pédro,Grossiste,San-Pédro,Sud-Ouest,1
+CL064,Magasin Fofana Man,Semi-grossiste,Man,Ouest,2
+CL065,Ets Brou Abidjan,Grossiste,Abidjan,Abidjan,0
+CL066,Comptoir Coulibaly Yamoussoukro,Grossiste,Yamoussoukro,Centre,1
+CL067,Alimentation Traoré Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL068,Super Diabaté Daloa,Grande distribution,Daloa,Centre-Ouest,1
+CL069,Comptoir Koné Abidjan,Grossiste,Abidjan,Abidjan,0
+CL070,Distri Kouamé Grand-Bassam,Distributeur,Grand-Bassam,Sud,1
+CL071,Distri Aka Bouaké,Distributeur,Bouaké,Centre,1
+CL072,Magasin N'Guessan San-Pédro,Semi-grossiste,San-Pédro,Sud-Ouest,1
+CL073,Hyper Soro Korhogo,Grande distribution,Korhogo,Nord,2
+CL074,Distri Konan Abidjan,Distributeur,Abidjan,Abidjan,0
+CL075,Ets Soro San-Pédro,Grossiste,San-Pédro,Sud-Ouest,1
+CL076,Boutique N'Guessan Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL077,Ets Kouassi Abidjan,Grossiste,Abidjan,Abidjan,0
+CL078,Ets Kouassi Yamoussoukro,Grossiste,Yamoussoukro,Centre,1
+CL079,Dépôt Coulibaly Bingerville,Distributeur,Bingerville,Abidjan,0
+CL080,Comptoir Bamba Man,Grossiste,Man,Ouest,2
+CL081,Distri Touré Daloa,Distributeur,Daloa,Centre-Ouest,1
+CL082,Ets Assi Abidjan,Grossiste,Abidjan,Abidjan,0
+CL083,Magasin Diallo Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL084,Dépôt Koné Bouaké,Distributeur,Bouaké,Centre,1
+CL085,Super Konan Abidjan,Grande distribution,Abidjan,Abidjan,0
+CL086,Négoce Brou Bouaké,Distributeur,Bouaké,Centre,1
+CL087,Grossiste Coulibaly Abidjan,Grossiste,Abidjan,Abidjan,0
+CL088,Magasin Assi Korhogo,Semi-grossiste,Korhogo,Nord,2
+CL089,Marché Aka Abidjan,Grande distribution,Abidjan,Abidjan,0
+CL090,Super Touré Yamoussoukro,Grande distribution,Yamoussoukro,Centre,1
+CL091,Grossiste Diallo Abidjan,Grossiste,Abidjan,Abidjan,0
+CL092,Négoce Coulibaly San-Pédro,Distributeur,San-Pédro,Sud-Ouest,1
+CL093,Hyper Fofana Abidjan,Grande distribution,Abidjan,Abidjan,0
+CL094,Grossiste Konan Korhogo,Grossiste,Korhogo,Nord,2
+CL095,Magasin Traoré Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL096,Boutique Ouattara Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL097,Comptoir Brou Abidjan,Grossiste,Abidjan,Abidjan,0
+CL098,Boutique Yao Grand-Bassam,Semi-grossiste,Grand-Bassam,Sud,1
+CL099,Distri Aka Abidjan,Distributeur,Abidjan,Abidjan,0
+CL100,Ets Diallo Abidjan,Grossiste,Abidjan,Abidjan,0
+CL101,Marché Coulibaly Man,Grande distribution,Man,Ouest,2
+CL102,Dépôt Traoré Bouaké,Distributeur,Bouaké,Centre,1
+CL103,Comptoir Coulibaly Korhogo,Grossiste,Korhogo,Nord,2
+CL104,Magasin Touré Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL105,Comptoir Coulibaly Korhogo,Grossiste,Korhogo,Nord,2
+CL106,Ets Assi Abidjan,Grossiste,Abidjan,Abidjan,0
+CL107,Négoce Diabaté Abidjan,Distributeur,Abidjan,Abidjan,0
+CL108,Négoce Sangaré Bouaké,Distributeur,Bouaké,Centre,1
+CL109,Boutique Kacou Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL110,Dépôt Kacou Korhogo,Distributeur,Korhogo,Nord,2
+CL111,Distri Bamba Abidjan,Distributeur,Abidjan,Abidjan,0
+CL112,Hyper Soro Grand-Bassam,Grande distribution,Grand-Bassam,Sud,1
+CL113,Comptoir Kacou Abidjan,Grossiste,Abidjan,Abidjan,0
+CL114,Comptoir Kouamé Abidjan,Grossiste,Abidjan,Abidjan,0
+CL115,Grossiste Kacou Daloa,Grossiste,Daloa,Centre-Ouest,1
+CL116,Ets Ouattara San-Pédro,Grossiste,San-Pédro,Sud-Ouest,1
+CL117,Dépôt Sangaré Abidjan,Distributeur,Abidjan,Abidjan,0
+CL118,Alimentation Ouattara Abidjan,Semi-grossiste,Abidjan,Abidjan,0
+CL119,Dépôt N'Guessan Abidjan,Distributeur,Abidjan,Abidjan,0
+CL120,Ets Aka Abidjan,Grossiste,Abidjan,Abidjan,0
