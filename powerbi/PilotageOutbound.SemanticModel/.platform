@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PilotageOutbound"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a2c62fb9-b08e-428d-8529-c7fff572a44f"
+  }
+}

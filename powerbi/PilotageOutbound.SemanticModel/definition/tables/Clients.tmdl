@@ -1,0 +1,68 @@
+table Clients
+	lineageTag: b434ca65-6b57-4691-81ff-724eb7213c9f
+
+	column code_client
+		dataType: string
+		lineageTag: 4344df1a-cdeb-4451-95bf-1229616df4ec
+		summarizeBy: none
+		sourceColumn: code_client
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_client
+		dataType: string
+		lineageTag: 66c738df-6c15-47fa-8886-4f3ad9833e04
+		summarizeBy: none
+		sourceColumn: nom_client
+
+		annotation SummarizationSetBy = Automatic
+
+	column type_client
+		dataType: string
+		lineageTag: 34667b88-042f-4029-aaf1-95329d229dd2
+		summarizeBy: none
+		sourceColumn: type_client
+
+		annotation SummarizationSetBy = Automatic
+
+	column ville
+		dataType: string
+		lineageTag: d867ebc8-9c45-4fd9-bd18-d7d720686d7d
+		summarizeBy: none
+		sourceColumn: ville
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: d7a33c87-86ab-4b70-a497-1a9d824a42a7
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column delai_transport_jours
+		dataType: int64
+		formatString: 0
+		lineageTag: c92bf4c0-70cf-4112-9606-ffcec6ee25eb
+		summarizeBy: sum
+		sourceColumn: delai_transport_jours
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Clients = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("clients.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"code_client", type text}, {"nom_client", type text}, {"type_client", type text},
+				        {"ville", type text}, {"region", type text}, {"delai_transport_jours", Int64.Type}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

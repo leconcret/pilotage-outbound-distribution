@@ -1,0 +1,24 @@
+/// Dossier des fichiers CSV
+expression DossierData = "C:\Projets\pilotage-outbound-distribution\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: b0d9738a-afff-46de-bb88-f3ba5776d4c1
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression fnLireCsv =
+		(nomFichier as text) as table =>
+		let
+		    Source = Csv.Document(
+		        File.Contents(DossierData & nomFichier),
+		        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+		    ),
+		    EnTetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+		in
+		    EnTetes
+	lineageTag: f4e49c62-c6cb-4a2e-bf05-c6dc8da1f331
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Function
+
