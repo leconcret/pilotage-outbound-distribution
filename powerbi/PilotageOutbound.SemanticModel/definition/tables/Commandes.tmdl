@@ -1,0 +1,97 @@
+table Commandes
+	lineageTag: 3afc9c97-7e05-4457-aa31-387fe4ebb9cc
+
+	column num_commande
+		dataType: string
+		lineageTag: 90031aa8-5e83-45f4-bc66-c5f849a55652
+		summarizeBy: none
+		sourceColumn: num_commande
+
+		annotation SummarizationSetBy = Automatic
+
+	column code_client
+		dataType: string
+		lineageTag: 578c16ef-0dca-481b-830a-386fff8c3fe6
+		summarizeBy: none
+		sourceColumn: code_client
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_commande
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f7073017-4ad2-4727-a407-586d4ab9ec24
+		summarizeBy: none
+		sourceColumn: date_commande
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column date_expedition_prevue
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0a709e79-fe8d-472f-9e7f-6c38deb410aa
+		summarizeBy: none
+		sourceColumn: date_expedition_prevue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column date_livraison_promise
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 937b234a-43ea-455d-922c-1cdf3b2314d8
+		summarizeBy: none
+		sourceColumn: date_livraison_promise
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column priorite
+		dataType: string
+		lineageTag: ed3fd1f8-ffa4-4767-a6d3-f62dcb775f8c
+		summarizeBy: none
+		sourceColumn: priorite
+
+		annotation SummarizationSetBy = Automatic
+
+	column num_expedition
+		dataType: string
+		lineageTag: 80e9e13e-762b-4aad-9df1-4f4fd5c0daa1
+		summarizeBy: none
+		sourceColumn: num_expedition
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_livraison_reelle
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e2074d4c-33e8-4001-afa2-59cfd42977d3
+		summarizeBy: none
+		sourceColumn: date_livraison_reelle
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Commandes = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("commandes.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"num_commande", type text}, {"code_client", type text},
+				        {"date_commande", type date}, {"date_expedition_prevue", type date},
+				        {"date_livraison_promise", type date}, {"priorite", type text},
+				        {"num_expedition", type text}, {"date_livraison_reelle", type date}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

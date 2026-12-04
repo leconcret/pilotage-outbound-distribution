@@ -1,0 +1,60 @@
+table Quais
+	lineageTag: 669e87af-2778-4410-82be-0d638c406a55
+
+	column code_quai
+		dataType: string
+		lineageTag: ba5c8c67-00d7-454d-a3b9-6bc187bded01
+		summarizeBy: none
+		sourceColumn: code_quai
+
+		annotation SummarizationSetBy = Automatic
+
+	column zone
+		dataType: string
+		lineageTag: bdee5755-5a65-49b1-9ef8-c76f466bcf6d
+		summarizeBy: none
+		sourceColumn: zone
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_ouverture
+		dataType: string
+		lineageTag: 5e1f899b-1d3b-4dbb-8a04-3798c2654863
+		summarizeBy: none
+		sourceColumn: heure_ouverture
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_fermeture
+		dataType: string
+		lineageTag: 2e4b8cde-c40b-4d7b-bc31-aa8f317b0116
+		summarizeBy: none
+		sourceColumn: heure_fermeture
+
+		annotation SummarizationSetBy = Automatic
+
+	column duree_ouverture_min
+		dataType: int64
+		formatString: 0
+		lineageTag: 49d1c23f-a124-4348-b2d0-afff74e0b500
+		summarizeBy: none
+		sourceColumn: duree_ouverture_min
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Quais = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("quais.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"code_quai", type text}, {"zone", type text}, {"heure_ouverture", type text},
+				        {"heure_fermeture", type text}, {"duree_ouverture_min", Int64.Type}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

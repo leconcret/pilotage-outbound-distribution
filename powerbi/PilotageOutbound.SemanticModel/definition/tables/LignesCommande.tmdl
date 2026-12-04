@@ -1,0 +1,63 @@
+table LignesCommande
+	lineageTag: 72eafe42-c2c9-4b8c-975c-1041c6e5e98e
+
+	column num_commande
+		dataType: string
+		lineageTag: ab2e432c-3852-4d41-952d-46505da6a0bd
+		summarizeBy: none
+		sourceColumn: num_commande
+
+		annotation SummarizationSetBy = Automatic
+
+	column code_produit
+		dataType: string
+		lineageTag: c14ae7fa-9ad2-4463-a224-1763f94171ed
+		summarizeBy: none
+		sourceColumn: code_produit
+
+		annotation SummarizationSetBy = Automatic
+
+	column qte_commandee_cartons
+		dataType: int64
+		formatString: 0
+		lineageTag: d8105c19-7cde-401d-b723-7f8cb5e42a13
+		summarizeBy: sum
+		sourceColumn: qte_commandee_cartons
+
+		annotation SummarizationSetBy = Automatic
+
+	column qte_livree_cartons
+		dataType: int64
+		formatString: 0
+		lineageTag: 09933de0-8948-431c-aa7e-bbf88c53ab48
+		summarizeBy: sum
+		sourceColumn: qte_livree_cartons
+
+		annotation SummarizationSetBy = Automatic
+
+	column motif_ecart
+		dataType: string
+		lineageTag: 3819389d-598f-479e-835f-576819514787
+		summarizeBy: none
+		sourceColumn: motif_ecart
+
+		annotation SummarizationSetBy = Automatic
+
+	partition LignesCommande = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("lignes_commande.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"num_commande", type text}, {"code_produit", type text},
+				        {"qte_commandee_cartons", Int64.Type}, {"qte_livree_cartons", Int64.Type},
+				        {"motif_ecart", type text}
+				    }, "en-US"),
+				    VideEnNull = Table.ReplaceValue(Types, "", null, Replacer.ReplaceValue, {"motif_ecart"})
+				in
+				    VideEnNull
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

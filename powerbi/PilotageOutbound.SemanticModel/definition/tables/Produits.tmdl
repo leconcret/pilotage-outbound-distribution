@@ -1,0 +1,71 @@
+table Produits
+	lineageTag: d2e5c4f4-08eb-4cf2-90bc-271cd62a330e
+
+	column code_produit
+		dataType: string
+		lineageTag: e81f8c26-e837-49a8-8fab-a0c2836c3e60
+		summarizeBy: none
+		sourceColumn: code_produit
+
+		annotation SummarizationSetBy = Automatic
+
+	column designation
+		dataType: string
+		lineageTag: 1cdd8ee6-f010-49cb-a6d4-a0548a25154a
+		summarizeBy: none
+		sourceColumn: designation
+
+		annotation SummarizationSetBy = Automatic
+
+	column famille
+		dataType: string
+		lineageTag: bd4593a8-7701-466f-b66a-065b15de3957
+		summarizeBy: none
+		sourceColumn: famille
+
+		annotation SummarizationSetBy = Automatic
+
+	column cartons_par_palette
+		dataType: int64
+		formatString: 0
+		lineageTag: c07119ab-a8b3-429e-8390-3015ac857490
+		summarizeBy: none
+		sourceColumn: cartons_par_palette
+
+		annotation SummarizationSetBy = Automatic
+
+	column poids_carton_kg
+		dataType: double
+		lineageTag: 7baa5b9d-891f-4ca0-9146-706536d1826e
+		summarizeBy: none
+		sourceColumn: poids_carton_kg
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column prix_carton_fcfa
+		dataType: int64
+		formatString: 0
+		lineageTag: 30db45ad-35af-492c-8067-c0bbbb8a9892
+		summarizeBy: none
+		sourceColumn: prix_carton_fcfa
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Produits = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("produits.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"code_produit", type text}, {"designation", type text}, {"famille", type text},
+				        {"cartons_par_palette", Int64.Type}, {"poids_carton_kg", type number}, {"prix_carton_fcfa", Int64.Type}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,54 @@
+table Transporteurs
+	lineageTag: 13115cbd-20e0-4183-a43b-1016845c28fb
+
+	column code_transporteur
+		dataType: string
+		lineageTag: 92539a29-3119-4f59-bae1-88677e998d5c
+		summarizeBy: none
+		sourceColumn: code_transporteur
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_transporteur
+		dataType: string
+		lineageTag: 02982e15-4e3d-4621-8045-1fa2fe089525
+		summarizeBy: none
+		sourceColumn: nom_transporteur
+
+		annotation SummarizationSetBy = Automatic
+
+	column taux_ponctualite_contractuel
+		dataType: double
+		lineageTag: a0c14e17-1055-4e87-8378-8e224eb6c896
+		summarizeBy: none
+		sourceColumn: taux_ponctualite_contractuel
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column retard_moyen_min
+		dataType: int64
+		formatString: 0
+		lineageTag: c5bba1de-051b-4372-8509-bfc3552df3f2
+		summarizeBy: none
+		sourceColumn: retard_moyen_min
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Transporteurs = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("transporteurs.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"code_transporteur", type text}, {"nom_transporteur", type text},
+				        {"taux_ponctualite_contractuel", Percentage.Type}, {"retard_moyen_min", Int64.Type}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

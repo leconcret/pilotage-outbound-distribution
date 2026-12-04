@@ -1,0 +1,167 @@
+table Expeditions
+	lineageTag: 576013ce-4e83-4d45-a722-35814d5d8c5c
+
+	column num_expedition
+		dataType: string
+		lineageTag: 79704536-4ec4-45d5-9c54-8b154d60686c
+		summarizeBy: none
+		sourceColumn: num_expedition
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_expedition
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 91e62efc-846c-4688-95dd-f864c9b18edc
+		summarizeBy: none
+		sourceColumn: date_expedition
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column region_destination
+		dataType: string
+		lineageTag: 5cc97b5b-0864-46cc-9c6f-2d8017d8f258
+		summarizeBy: none
+		sourceColumn: region_destination
+
+		annotation SummarizationSetBy = Automatic
+
+	column code_transporteur
+		dataType: string
+		lineageTag: 22710d77-3814-48d9-bd67-5a9ea8e428a1
+		summarizeBy: none
+		sourceColumn: code_transporteur
+
+		annotation SummarizationSetBy = Automatic
+
+	column type_camion
+		dataType: string
+		lineageTag: 5b46a773-5bd2-4a6c-bf6d-7260285ff822
+		summarizeBy: none
+		sourceColumn: type_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacite_palettes
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a46bd93-270f-4863-a13b-d640c5273533
+		summarizeBy: sum
+		sourceColumn: capacite_palettes
+
+		annotation SummarizationSetBy = Automatic
+
+	column palettes_chargees
+		dataType: double
+		lineageTag: 5b8c2d5b-826b-4766-84fc-0d65277770f3
+		summarizeBy: sum
+		sourceColumn: palettes_chargees
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column nb_commandes
+		dataType: int64
+		formatString: 0
+		lineageTag: 861ebb35-3262-466e-aba3-383e222ab8ae
+		summarizeBy: sum
+		sourceColumn: nb_commandes
+
+		annotation SummarizationSetBy = Automatic
+
+	column code_quai
+		dataType: string
+		lineageTag: 086c502b-46e0-4331-b32e-42a9d90d0e85
+		summarizeBy: none
+		sourceColumn: code_quai
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_arrivee_prevue
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 34efd2aa-d596-4ec2-aa1b-1f344dee304c
+		summarizeBy: none
+		sourceColumn: heure_arrivee_prevue
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_arrivee_camion
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b5d27b54-a7d0-4a0a-bd70-6e31f4f66109
+		summarizeBy: none
+		sourceColumn: heure_arrivee_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_debut_chargement
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: dc7d48d5-7b4e-4a31-8ced-87c3b45fd1a0
+		summarizeBy: none
+		sourceColumn: heure_debut_chargement
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_fin_chargement
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 77da83c3-63cb-4a17-b0fb-322aa57fa6cb
+		summarizeBy: none
+		sourceColumn: heure_fin_chargement
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_depart_prevue
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e3e473d4-1ada-40d5-ad97-f905bf2b416e
+		summarizeBy: none
+		sourceColumn: heure_depart_prevue
+
+		annotation SummarizationSetBy = Automatic
+
+	column heure_depart_reelle
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9a542291-bf2e-4489-91d9-722132792b67
+		summarizeBy: none
+		sourceColumn: heure_depart_reelle
+
+		annotation SummarizationSetBy = Automatic
+
+	column cause_retard
+		dataType: string
+		lineageTag: f71d3837-4ced-41c0-a33c-f6a8d49e0172
+		summarizeBy: none
+		sourceColumn: cause_retard
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Expeditions = m
+		mode: import
+		source =
+				let
+				    Source = fnLireCsv("expeditions.csv"),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"num_expedition", type text}, {"date_expedition", type date},
+				        {"region_destination", type text}, {"code_transporteur", type text}, {"type_camion", type text},
+				        {"capacite_palettes", Int64.Type}, {"palettes_chargees", type number}, {"nb_commandes", Int64.Type},
+				        {"code_quai", type text},
+				        {"heure_arrivee_prevue", type datetime}, {"heure_arrivee_camion", type datetime},
+				        {"heure_debut_chargement", type datetime}, {"heure_fin_chargement", type datetime},
+				        {"heure_depart_prevue", type datetime}, {"heure_depart_reelle", type datetime},
+				        {"cause_retard", type text}
+				    }, "en-US"),
+				    VideEnNull = Table.ReplaceValue(Types, "", null, Replacer.ReplaceValue, {"cause_retard"})
+				in
+				    VideEnNull
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -45,7 +45,7 @@ table Clients
 		dataType: int64
 		formatString: 0
 		lineageTag: c92bf4c0-70cf-4112-9606-ffcec6ee25eb
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: delai_transport_jours
 
 		annotation SummarizationSetBy = Automatic

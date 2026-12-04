@@ -10,13 +10,91 @@
       "nodes": [
         {
           "location": {
-            "x": 0,
-            "y": 0
+            "x": 1200.9859196793243,
+            "y": 325.79645779347425
           },
           "nodeIndex": "Clients",
           "nodeLineageTag": "b434ca65-6b57-4691-81ff-724eb7213c9f",
           "size": {
             "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.46965505542971,
+            "y": -40.393773959251462
+          },
+          "nodeIndex": "Commandes",
+          "nodeLineageTag": "3afc9c97-7e05-4457-aa31-387fe4ebb9cc",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 679.995269309646,
+            "y": 283.34335313790348
+          },
+          "nodeIndex": "Expeditions",
+          "nodeLineageTag": "576013ce-4e83-4d45-a722-35814d5d8c5c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.21920749773756,
+            "y": -25.252899238118061
+          },
+          "nodeIndex": "LignesCommande",
+          "nodeLineageTag": "72eafe42-c2c9-4b8c-975c-1041c6e5e98e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": -50
+          },
+          "nodeIndex": "Produits",
+          "nodeLineageTag": "d2e5c4f4-08eb-4cf2-90bc-271cd62a330e",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 966.98591967932441,
+            "y": 625.59291558694849
+          },
+          "nodeIndex": "Quais",
+          "nodeLineageTag": "669e87af-2778-4410-82be-0d638c406a55",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 935.29928313824666,
+            "y": 54.292899638071844
+          },
+          "nodeIndex": "Transporteurs",
+          "nodeLineageTag": "13115cbd-20e0-4183-a43b-1016845c28fb",
+          "size": {
+            "height": 176,
             "width": 234
           },
           "zIndex": 0

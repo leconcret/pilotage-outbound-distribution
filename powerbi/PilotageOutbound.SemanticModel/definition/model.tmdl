@@ -9,11 +9,17 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["DossierData","fnLireCsv","Clients"]
+annotation PBI_QueryOrder = ["DossierData","fnLireCsv","Clients","Produits","Transporteurs","Quais","Commandes","LignesCommande","Expeditions"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
 ref table Clients
+ref table Produits
+ref table Transporteurs
+ref table Quais
+ref table Commandes
+ref table LignesCommande
+ref table Expeditions
 
 ref cultureInfo fr-FR
 

@@ -1,0 +1,24 @@
+relationship AutoDetected_9de80396-3904-4027-8be6-2edd66d59720
+	fromColumn: Commandes.code_client
+	toColumn: Clients.code_client
+
+relationship AutoDetected_0f721308-6f02-4f19-bf74-b4cbea421ce1
+	fromColumn: LignesCommande.code_produit
+	toColumn: Produits.code_produit
+
+relationship AutoDetected_2e12bc72-f226-4f8b-bd5e-0de0cb7534f2
+	fromColumn: Expeditions.code_transporteur
+	toColumn: Transporteurs.code_transporteur
+
+relationship AutoDetected_5d2ed759-4a93-4178-9c7d-68e86341c5c7
+	fromColumn: Expeditions.code_quai
+	toColumn: Quais.code_quai
+
+relationship AutoDetected_03100461-5b6a-4b18-9f99-cd9d39e7d0f5
+	fromColumn: LignesCommande.num_commande
+	toColumn: Commandes.num_commande
+
+relationship AutoDetected_5ea60c29-f8a9-4e23-bac1-ae95000b788b
+	fromColumn: Commandes.num_expedition
+	toColumn: Expeditions.num_expedition
+
