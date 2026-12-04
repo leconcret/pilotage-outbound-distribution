@@ -1,0 +1,98 @@
+table Calendrier
+	lineageTag: b514e21b-94f2-4e00-82a8-e9b2e2a78f51
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Long Date
+		lineageTag: f4d89e02-30b3-4c8e-a166-f292635de258
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Année
+		formatString: 0
+		lineageTag: b26a658c-d243-4e94-9d5f-413b86c459a9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Année]
+
+		annotation SummarizationSetBy = User
+
+	column 'N° mois'
+		formatString: 0
+		lineageTag: fa997014-7bb3-40fe-895b-8c6be46ed1d5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [N° mois]
+
+		annotation SummarizationSetBy = User
+
+	column Mois
+		lineageTag: 26dd6f7d-48f9-4248-bb29-7ecbf699c276
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mois]
+		sortByColumn: Année-Mois
+
+		annotation SummarizationSetBy = Automatic
+
+	column Année-Mois
+		lineageTag: 0e0fddd5-7c12-4792-970a-1b271592cfd9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Année-Mois]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'N° jour'
+		formatString: 0
+		lineageTag: 0974feeb-086d-4766-ab83-10d063632d75
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [N° jour]
+
+		annotation SummarizationSetBy = User
+
+	column Jour
+		lineageTag: 126067bb-244e-4583-b944-53e98b3990d6
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Jour]
+		sortByColumn: 'N° jour'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semaine
+		formatString: 0
+		lineageTag: 85557fa0-d81d-4c4c-aefc-69a04cf2fed0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Semaine]
+
+		annotation SummarizationSetBy = User
+
+	partition Calendrier = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS (
+				    CALENDAR (
+				        DATE ( YEAR ( MIN ( Commandes[date_commande] ) ), 1, 1 ),
+				        DATE ( YEAR ( MAX ( Commandes[date_livraison_reelle] ) ), 12, 31 )
+				    ),
+				    "Année", YEAR ( [Date] ),
+				    "N° mois", MONTH ( [Date] ),
+				    "Mois", FORMAT ( [Date], "mmm yyyy" ),
+				    "Année-Mois", FORMAT ( [Date], "yyyy-mm" ),
+				    "N° jour", WEEKDAY ( [Date], 2 ),
+				    "Jour", FORMAT ( [Date], "dddd" ),
+				    "Semaine", WEEKNUM ( [Date], 2 )
+				)
+
+	annotation PBI_Id = 1f51c181bf86422b95598871d53f80cc
+

@@ -18,7 +18,11 @@ relationship AutoDetected_03100461-5b6a-4b18-9f99-cd9d39e7d0f5
 	fromColumn: LignesCommande.num_commande
 	toColumn: Commandes.num_commande
 
-relationship AutoDetected_5ea60c29-f8a9-4e23-bac1-ae95000b788b
-	fromColumn: Commandes.num_expedition
-	toColumn: Expeditions.num_expedition
+relationship 17f099cc-6b7e-3b28-9277-8493a477c478
+	fromColumn: Commandes.date_commande
+	toColumn: Calendrier.Date
+
+relationship 6ebc3863-9231-41d7-697d-55c646962347
+	fromColumn: Expeditions.date_expedition
+	toColumn: Calendrier.Date
 

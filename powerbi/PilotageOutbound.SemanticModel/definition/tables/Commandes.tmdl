@@ -1,6 +1,65 @@
 table Commandes
 	lineageTag: 3afc9c97-7e05-4457-aa31-387fe4ebb9cc
 
+	measure 'Nb commandes' = COUNTROWS ( Commandes )
+		formatString: 0
+		lineageTag: 2830c872-2990-410b-b61e-e7f226b519bd
+
+	measure 'Commandes à l''heure' =
+			
+			COUNTROWS (
+			    FILTER ( Commandes, Commandes[date_livraison_reelle] <= Commandes[date_livraison_promise] )
+			)
+		formatString: 0
+		lineageTag: eaad5db5-59b4-43a1-ac57-83e7e2653afe
+
+	measure 'Commandes complètes' =
+			
+			COUNTROWS (
+			    FILTER (
+			        Commandes,
+			        ISBLANK (
+			            CALCULATE (
+			                COUNTROWS ( FILTER ( LignesCommande, LignesCommande[qte_livree_cartons] < LignesCommande[qte_commandee_cartons] ) )
+			            )
+			        )
+			    )
+			)
+		formatString: 0
+		lineageTag: 31953efd-4033-4ba0-99b8-f7ab496ed596
+
+	measure 'Commandes OTIF' =
+			
+			COUNTROWS (
+			    FILTER (
+			        Commandes,
+			        Commandes[date_livraison_reelle] <= Commandes[date_livraison_promise]
+			            && ISBLANK (
+			                CALCULATE (
+			                    COUNTROWS ( FILTER ( LignesCommande, LignesCommande[qte_livree_cartons] < LignesCommande[qte_commandee_cartons] ) )
+			                )
+			            )
+			    )
+			)
+		formatString: 0
+		lineageTag: fbb163c2-4d29-42ef-8e24-683a496b291c
+
+	measure '% On Time' = DIVIDE ( [Commandes à l'heure], [Nb commandes] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: a4897ef1-0491-462f-b26e-02f9f1d61858
+
+	measure '% In Full' = DIVIDE ( [Commandes complètes], [Nb commandes] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: efa26728-4693-46f8-8e80-53d2cccf3d54
+
+	measure '% OTIF' = DIVIDE ( [Commandes OTIF], [Nb commandes] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 6b8a5cc0-03f3-445b-b89e-8d492d478ab3
+
+	measure 'Objectif OTIF' = 0.95
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: bff6d927-de01-43a6-8d8d-b0027f709fef
+
 	column num_commande
 		dataType: string
 		lineageTag: 90031aa8-5e83-45f4-bc66-c5f849a55652
