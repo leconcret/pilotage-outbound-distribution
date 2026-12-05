@@ -1,6 +1,52 @@
 table Expeditions
 	lineageTag: 576013ce-4e83-4d45-a722-35814d5d8c5c
 
+	measure 'Nb camions' = COUNTROWS ( Expeditions )
+		formatString: 0
+		lineageTag: a5b77a96-8eaa-420f-8c11-ff6b4f3d9840
+
+	measure 'Taux de remplissage' =
+			
+			DIVIDE ( SUM ( Expeditions[palettes_chargees] ), SUM ( Expeditions[capacite_palettes] ) )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 8941f02f-47be-42e9-9278-0e1021c8a579
+
+	measure 'Départs en retard' =
+			
+			COUNTROWS (
+			    FILTER (
+			        Expeditions,
+			        ( Expeditions[heure_depart_reelle] - Expeditions[heure_depart_prevue] ) * 1440 > 15
+			    )
+			)
+		formatString: 0
+		lineageTag: 0b3554de-221c-4ef5-9fc5-1714e6c09d47
+
+	measure 'Retard moyen au départ (min)' =
+			
+			AVERAGEX (
+			    Expeditions,
+			    ( Expeditions[heure_depart_reelle] - Expeditions[heure_depart_prevue] ) * 1440
+			)
+		formatString: 0
+		lineageTag: c5669b12-e21d-4293-95a4-6afa02ef0d8a
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Taux d''occupation des quais' =
+			
+			VAR MinutesAQuai =
+			    SUMX ( Expeditions, ( Expeditions[heure_depart_reelle] - Expeditions[heure_debut_chargement] ) * 1440 )
+			VAR NbJours = DISTINCTCOUNT ( Expeditions[date_expedition] )
+			RETURN
+			    DIVIDE ( MinutesAQuai, NbJours * SUM ( Quais[duree_ouverture_min] ) )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: a41b55dd-1f6c-4c0f-a8e2-b89faa015e27
+
+	measure '% Départs en retard' = DIVIDE ( [Départs en retard], [Nb camions] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: c6eba15a-c2ab-4624-bd0e-80dd30055356
+
 	column num_expedition
 		dataType: string
 		lineageTag: 79704536-4ec4-45d5-9c54-8b154d60686c

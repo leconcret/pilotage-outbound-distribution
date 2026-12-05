@@ -1,6 +1,22 @@
 table LignesCommande
 	lineageTag: 72eafe42-c2c9-4b8c-975c-1041c6e5e98e
 
+	measure 'Cartons commandés' = SUM ( LignesCommande[qte_commandee_cartons] )
+		formatString: 0
+		lineageTag: 853c1e98-f37d-4e67-81e1-adcb64bf6af2
+
+	measure 'Cartons livrés' = SUM ( LignesCommande[qte_livree_cartons] )
+		formatString: 0
+		lineageTag: a23f1ae1-3fcc-47c3-979c-80b43fd7c42e
+
+	measure 'Cartons manquants' = [Cartons commandés] - [Cartons livrés]
+		formatString: 0
+		lineageTag: 014b24ff-6009-48b1-9799-1db759cd5747
+
+	measure 'Taux de service' = DIVIDE ( [Cartons livrés], [Cartons commandés] )
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 6f2fce6a-eb81-4da9-92e7-1984c03c83f3
+
 	column num_commande
 		dataType: string
 		lineageTag: ab2e432c-3852-4d41-952d-46505da6a0bd
