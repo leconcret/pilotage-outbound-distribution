@@ -56,7 +56,7 @@ table Commandes
 		formatString: 0.0\ %;-0.0\ %;0.0\ %
 		lineageTag: 6b8a5cc0-03f3-445b-b89e-8d492d478ab3
 
-	measure 'Objectif OTIF' = 0.95
+	measure 'Objectif OTIF' = IF ( NOT ISBLANK ( [Nb commandes] ), 0.95 )
 		formatString: 0.0\ %;-0.0\ %;0.0\ %
 		lineageTag: bff6d927-de01-43a6-8d8d-b0027f709fef
 
