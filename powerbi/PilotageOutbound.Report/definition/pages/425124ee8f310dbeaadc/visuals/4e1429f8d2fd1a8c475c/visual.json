@@ -1,0 +1,150 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "4e1429f8d2fd1a8c475c",
+  "position": {
+    "x": 32.5,
+    "y": 562.5,
+    "z": 3,
+    "height": 517.5,
+    "width": 747.5,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expeditions"
+                    }
+                  },
+                  "Property": "cause_retard"
+                }
+              },
+              "queryRef": "Expeditions.cause_retard",
+              "nativeQueryRef": "cause_retard",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expeditions"
+                    }
+                  },
+                  "Property": "Départs en retard"
+                }
+              },
+              "queryRef": "Expeditions.Départs en retard",
+              "nativeQueryRef": "Départs en retard"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Expeditions"
+                  }
+                },
+                "Property": "Départs en retard"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Causes des retards de départ'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6c2ba03028ab05b80095",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Expeditions"
+              }
+            },
+            "Property": "cause_retard"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ffff53c4bf04ac6bd7e0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Expeditions"
+              }
+            },
+            "Property": "Départs en retard"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
